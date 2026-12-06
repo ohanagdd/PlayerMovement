@@ -6,7 +6,7 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float moveSpeed = 5f;
     private Rigidbody2D rb;
     private Vector2 moveInput; // start moveinput
-    private Animator animator;
+    private Animator animator; // refernce to animator 
     
     void Start()
     {
@@ -14,7 +14,7 @@ public class PlayerMovement : MonoBehaviour
         animator = GetComponent<Animator>();
     }
 
-    // Update is called once per frame
+
     void Update()
     {
         rb.linearVelocity = moveInput * moveSpeed;
